@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "She _______ (study) for three hours before taking a break.",
+    "options": ["has been studying", "have been studying", "had been studying"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "I _______ (play) the piano since morning.",
+    "options": ["have been playing", "has been playing", "had been playing"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "By the time the teacher arrived, they _______ (wait) for twenty minutes.",
+    "options": ["have been waiting", "had been waiting", "will have been waiting"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "By next week, I _______ (train) for the school race for one month.",
+    "options": ["will have been training", "have been training", "had been training"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "He _______ (read) the same book for hours yesterday.",
+    "options": ["has been reading", "had been reading", "will have been reading"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "They _______ (play) football all morning.",
+    "options": ["has been playing", "have been playing", "had been playing"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "By the end of this year, she _______ (paint) for five years.",
+    "options": ["will have been painting", "has been painting", "had been painting"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "I _______ (practice) my handwriting every day this week.",
+    "options": ["have been practising", "had been practising", "will have been practising"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9",
+    "question": "By the time we reached the park, it _______ (rain) for hours.",
+    "options": ["has been raining", "had been raining", "will have been raining"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "By tomorrow, I _______ (study) for the exam for two weeks.",
+    "options": ["will have been studying", "have been studying", "will had been studying"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Identify the tense: “She has been cleaning her room all morning.”",
+    "options": ["Present perfect continuous", "Past perfect continuous", "Future perfect continuous"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Identify the tense: “By the time he arrived, they had been waiting for an hour.”",
+    "options": ["Present perfect continuous", "Past perfect continuous", "Future perfect continuous"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Identify the tense: “By next month, I will have been practising piano for three years.”",
+    "options": ["Present perfect continuous", "Past perfect continuous", "Future perfect continuous"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Choose the correct sentence:",
+    "options": ["I has been learning English for two years.", "I have been learning English for two years.", "I had been learning English for two years."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Choose the correct sentence:",
+    "options": ["She had been running before the rain started.", "She has been running before the rain started.", "She will have been running before the rain started."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Identify the tense: “I have been reading this book for three days.”",
+    "options": ["Present perfect continuous", "Past perfect continuous", "Future perfect continuous"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Choose the correct sentence:",
+    "options": ["By tomorrow, she will have been working on the project for six hours.", "By tomorrow, she has been working on the project for six hours.", "By tomorrow, she had been working on the project for six hours."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Choose the correct sentence:",
+    "options": ["They have been studying when the lights went out.", "They had been studying when the lights went out.", "They will have been studying when the lights went out."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Identify the tense: “By the time the match begins, the players will have been training for months.”",
+    "options": ["Present perfect continuous", "Past perfect continuous", "Future perfect continuous"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Identify the tense: “They have been practising for the school play all week.”",
+    "options": ["Present perfect continuous", "Past perfect continuous", "Future perfect continuous"],
+    "correct": 0
+  }
+]
